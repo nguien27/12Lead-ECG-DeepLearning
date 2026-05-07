@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# PhysioNet Dataset (Large files)
+a-large-scale-12-lead-electrocardiogram-database-for-arrhythmia-study-1.0.0/
+*.mat
+*.hea
+*.dat
+
+# Processed Data
+data/processed/*
+!data/processed/.gitkeep
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Models
+models/*.h5
+models/*.hdf5
+models/*.pb
+models/*.pth
+models/*.ckpt
+!models/.gitkeep
+
+# Results & Logs
+results/*
+!results/.gitkeep
+logs/
+*.log
+tensorboard/
+wandb/
+runs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Kaggle
+kaggle.json
+
+# Large output files
+*.csv
+!ConditionNames_SNOMED-CT.csv

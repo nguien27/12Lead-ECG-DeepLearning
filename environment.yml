@@ -1,0 +1,52 @@
+name: ecg-classification
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip>=23.0
+  
+  # Scientific Computing
+  - numpy>=1.24.0
+  - pandas>=2.0.0
+  - scipy>=1.10.0
+  
+  # Visualization
+  - matplotlib>=3.7.0
+  - seaborn>=0.12.0
+  
+  # Machine Learning
+  - scikit-learn>=1.2.0
+  
+  # Jupyter
+  - jupyter>=1.0.0
+  - ipykernel>=6.22.0
+  - notebook>=6.5.0
+  - ipywidgets>=8.0.0
+  
+  # Utilities
+  - tqdm>=4.65.0
+  - pyyaml>=6.0
+  
+  # File I/O
+  - h5py>=3.8.0
+  
+  # Pip packages (TensorFlow và các thư viện đặc biệt)
+  - pip:
+    - tensorflow>=2.19.0
+    - keras>=2.19.0
+    - wfdb>=4.1.0
+    - pywavelets>=1.4.0
+    - neurokit2>=0.2.0
+    - plotly>=5.14.0
+    - imbalanced-learn>=0.10.0
+    - iterative-stratification>=0.1.7
+    - tensorboard>=2.12.0
+    - wandb>=0.15.0
+    - python-dotenv>=1.0.0
+    - pyarrow>=12.0.0
+    - pytest>=7.3.0
+    - black>=23.3.0
+    - flake8>=6.0.0
+    - isort>=5.12.0
